@@ -1,0 +1,15 @@
+# 系统垃圾
+.DS_Store
+Thumbs.db
+
+# 缓存日志
+*.log
+*.cache
+*.tmp
+
+# 编辑器临时文件
+*~
+*.swp
+
+# node
+node_modules/
